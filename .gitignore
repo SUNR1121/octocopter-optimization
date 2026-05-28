@@ -1,0 +1,32 @@
+# External cloned repos — do not track
+DESDEO/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large binary model files
+*.pkl
+*.joblib
+
+# Generated output images
+output/
+*.html
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
